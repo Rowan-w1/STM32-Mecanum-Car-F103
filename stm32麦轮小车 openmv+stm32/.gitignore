@@ -1,0 +1,38 @@
+# Keil MDK STM32工程过滤
+# 本地窗口布局配置
+*.uvopt
+*.uvoptx
+*.uvgui.*
+*.uvguix.*
+
+# 编译中间文件
+*.obj
+*.o
+*.d
+*.crf
+*.lst
+*.lnp
+*.map
+*.sym
+*.tra
+*.dep
+
+# 可执行烧录文件
+*.axf
+*.hex
+*.bin
+*.elf
+
+# 日志、临时文件
+*.plg
+*.build_log.htm
+*.iex
+*.bak
+JLinkLog.txt
+*.log
+
+# 自动生成文件夹
+Objects/
+Listings/
+Debug/
+Release/
