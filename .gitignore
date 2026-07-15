@@ -1,0 +1,44 @@
+# Keil MDK 编译临时文件
+*.o
+*.d
+*.axf
+*.elf
+*.hex
+*.bin
+*.map
+*.crf
+*.lst
+*.lnp
+*.tra
+*.dep
+*.sct
+*.uvgui*
+*.uvoptx
+*.uvprojx.bak
+Objects/
+Listings/
+
+# STM32CubeMX 生成缓存
+/.cproject
+/.project
+/.settings
+Debug/
+Release/
+build/
+cmake-build-*
+
+# OpenMV 相关缓存
+*.pyc
+__pycache__/
+*.log
+*.tmp
+
+# 系统、编辑器缓存
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git 自身文件无需忽略，不要加/.git
